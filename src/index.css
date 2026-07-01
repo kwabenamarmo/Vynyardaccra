@@ -1,0 +1,351 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* The Vynyard, Accra Design System - Bold Luxury Boutique Hotel */
+
+@layer base {
+  :root {
+    /* Base - Warm cream with brand warmth */
+    --background: 24 45% 97%;
+    --foreground: 31 45% 12%;
+
+    /* Card colors */
+    --card: 24 50% 99%;
+    --card-foreground: 31 45% 12%;
+
+    /* Popover colors */
+    --popover: 24 50% 99%;
+    --popover-foreground: 31 45% 12%;
+
+    /* Primary - Deep Olive (legible as text on light surfaces) */
+    --primary: 50 38% 40%;
+    --primary-foreground: 24 45% 97%;
+    --primary-glow: 52 34% 52%;
+
+    /* Secondary - Deep Coffee Brown */
+    --secondary: 31 59% 24%;
+    --secondary-foreground: 24 45% 96%;
+
+    /* Muted - Soft warm sand */
+    --muted: 28 30% 92%;
+    --muted-foreground: 31 20% 38%;
+
+    /* Accent - Olive Sage */
+    --accent: 55 30% 50%;
+    --accent-foreground: 31 50% 14%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border and input */
+    --border: 30 22% 86%;
+    --input: 30 22% 86%;
+    --ring: 55 30% 50%;
+
+    /* Bold gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(50 38% 40%), hsl(52 36% 48%));
+    --gradient-hero: linear-gradient(180deg, hsl(31 59% 12% / 0.55), hsl(31 65% 8% / 0.85));
+    --gradient-luxury: linear-gradient(135deg, hsl(31 59% 22%), hsl(31 50% 32%));
+    --gradient-accent: linear-gradient(135deg, hsl(50 40% 38%), hsl(52 38% 46%));
+
+    /* Dramatic shadows */
+    --shadow-luxury: 0 30px 60px -15px hsl(31 40% 14% / 0.35);
+    --shadow-elegant: 0 15px 40px -12px hsl(31 40% 14% / 0.25);
+    --shadow-glow: 0 0 50px hsl(55 30% 50% / 0.35);
+    --shadow-card: 0 4px 30px hsl(31 40% 14% / 0.08);
+
+    /* Animations */
+    --transition-luxury: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 24 45% 97%;
+    --sidebar-foreground: 31 45% 12%;
+    --sidebar-primary: 55 30% 50%;
+    --sidebar-primary-foreground: 31 50% 14%;
+    --sidebar-accent: 55 30% 50%;
+    --sidebar-accent-foreground: 31 50% 14%;
+    --sidebar-border: 30 22% 86%;
+    --sidebar-ring: 55 30% 50%;
+  }
+
+  .dark {
+    /* Dark theme - Deep coffee night mode */
+    --background: 31 35% 7%;
+    --foreground: 24 40% 95%;
+
+    --card: 31 32% 10%;
+    --card-foreground: 24 40% 95%;
+
+    --popover: 31 32% 10%;
+    --popover-foreground: 24 40% 95%;
+
+    --primary: 55 32% 58%;
+    --primary-foreground: 31 50% 12%;
+    --primary-glow: 55 34% 68%;
+
+    --secondary: 31 45% 18%;
+    --secondary-foreground: 24 40% 95%;
+
+    --muted: 31 25% 16%;
+    --muted-foreground: 28 18% 62%;
+
+    --accent: 55 32% 58%;
+    --accent-foreground: 31 50% 12%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 31 25% 20%;
+    --input: 31 25% 20%;
+    --ring: 55 32% 58%;
+
+    --sidebar-background: 31 35% 9%;
+    --sidebar-foreground: 24 40% 95%;
+    --sidebar-primary: 55 32% 58%;
+    --sidebar-primary-foreground: 31 50% 12%;
+    --sidebar-accent: 55 32% 58%;
+    --sidebar-accent-foreground: 31 50% 12%;
+    --sidebar-border: 31 25% 20%;
+    --sidebar-ring: 55 32% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Hanken Grotesk', system-ui, sans-serif;
+    font-weight: 500;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+  }
+
+  strong, b {
+    font-weight: 700;
+  }
+
+  button, [role="button"], label {
+    font-weight: 400;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom selection color */
+  ::selection {
+    background: hsl(var(--primary) / 0.2);
+    color: hsl(var(--foreground));
+  }
+}
+
+/* Bold animations and effects */
+@layer utilities {
+  /* Hover lift with dramatic shadow */
+  .hover-lift {
+    transition: var(--transition-luxury);
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-12px);
+    box-shadow: var(--shadow-luxury);
+  }
+
+  /* Elegant fade-in animation */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(60px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  /* Stagger delays */
+  .delay-100 { animation-delay: 0.1s; }
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-300 { animation-delay: 0.3s; }
+  .delay-400 { animation-delay: 0.4s; }
+  .delay-500 { animation-delay: 0.5s; }
+
+  /* Scrolling animation for gallery */
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  .animate-scroll {
+    animation: scroll 40s linear infinite;
+  }
+
+  /* Bold text gradient */
+  .text-gradient-gold {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-accent {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Glass morphism - cleaner version */
+  .glass-morphism {
+    backdrop-filter: blur(24px) saturate(180%);
+    background: hsl(var(--background) / 0.85);
+    border-bottom: 1px solid hsl(var(--border) / 0.4);
+  }
+
+  .glass-dark {
+    backdrop-filter: blur(24px) saturate(180%);
+    background: hsl(0 0% 5% / 0.9);
+    border: 1px solid hsl(0 0% 100% / 0.1);
+  }
+
+  /* Parallax */
+  .parallax-slow {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+
+  /* Image hover zoom */
+  .img-zoom {
+    overflow: hidden;
+  }
+
+  .img-zoom img {
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .img-zoom:hover img {
+    transform: scale(1.08);
+  }
+
+  /* Underline animation for links */
+  .link-underline {
+    position: relative;
+  }
+
+  .link-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .link-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  /* Section divider */
+  .section-divider {
+    width: 60px;
+    height: 2px;
+    background: hsl(var(--primary));
+  }
+
+  /* Editorial typography */
+  .editorial-title {
+    font-family: 'Satoshi', system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  .editorial-subtitle {
+    font-family: 'Hanken Grotesk', system-ui, sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  /* Button hover glow */
+  .btn-glow {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-glow::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    filter: blur(20px);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+  }
+
+  .btn-glow:hover::before {
+    opacity: 0.5;
+  }
+}

@@ -1,0 +1,17 @@
+# The Vynyard, Accra
+
+> Residential luxury and total autonomy — premium serviced residences in Cantonments, Accra's diplomatic quarter.
+
+The Vynyard is a luxury residential hotel in Accra, Ghana, offering fully serviced one- and two-bedroom residences, corporate housing, and shared amenities including a pool, gym, and rooftop garden bar.
+
+## Pages
+
+- [Home](/): Overview of The Vynyard, Accra and its residential luxury offering.
+- [Our Story](/story): The brand story and philosophy behind The Vynyard.
+- [Residences](/suites): Serviced one- and two-bedroom residences and their features.
+- [Facilities & Experiences](/experiences): Pool, gym, rooftop garden bar, and shared venues.
+- [Corporate Housing](/corporate-housing): Extended-stay and corporate accommodation solutions.
+- [Events](/events): Meeting rooms, event spaces, and private venues.
+- [Blog](/blog): News, guides, and stories from The Vynyard.
+- [Contact](/contact): Location, enquiries, and booking information.
+- [FAQ](/faq): Answers to common questions about stays, amenities, and policies.
